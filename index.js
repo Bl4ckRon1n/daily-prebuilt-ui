@@ -55,7 +55,7 @@ async function createRoom() {
       enable_chat: true,
     },
   };
-
+/*
   try {
     let response = await fetch(newRoomEndpoint, {
         method: 'POST',
@@ -67,10 +67,10 @@ async function createRoom() {
   } catch (e) {
     console.error(e);
   }
-
+*/
   // Comment out the above and uncomment the below, using your own URL
   // if you prefer to test with a hardcoded room
-  return { url: 'https://your-domain.daily.co/hello' };
+  return { url: 'https://burlesondigital.daily.co/hello' };
 }
 
 async function createRoomAndStart() {
